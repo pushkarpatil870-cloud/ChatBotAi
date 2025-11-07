@@ -32,6 +32,7 @@ It interacts with the user, answers common questions, and simulates basic conver
 Understood how rule-based chatbots work using simple Python conditionals.
 
 ## 👨‍💻 Author
-**Fahim Shaikh**
+**Pushkar Patil**
+
 
 - SY BTECH in Computer Science & Engineering
